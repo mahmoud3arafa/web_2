@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahmoud Khader Arafah - Modern CV</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f2f4f8;
+      display: flex;
+      min-height: 100vh;
+      color: #333;
+    }
+    .sidebar {
+      width: 180px;
+      background: linear-gradient(180deg, #2c3e50, #4ca1af);
+      color: #fff;
+      padding: 25px 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      position: fixed;
+      height: 100%;
+    }
+    .sidebar h1 {
+      font-size: 1.2em;
+      margin-bottom: 5px;
+      line-height: 1.3em;
+    }
+    .sidebar p {
+      font-style: italic;
+      margin-bottom: 20px;
+      color: #dce3e7;
+      font-size: 0.8em;
+    }
+    .sidebar a {
+      color: #fff;
+      text-decoration: none;
+      margin: 7px 0;
+      font-weight: 500;
+      font-size: 0.85em;
+      transition: 0.3s;
+    }
+    .sidebar a:hover {
+      color: #ffd700;
+      transform: translateX(5px);
+    }
+    .content {
+      margin-left: 180px;
+      padding: 40px 35px;
+      width: calc(100% - 180px);
+    }
+    section {
+      margin-bottom: 50px;
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    h2 {
+      color: #2c3e50;
+      border-bottom: 3px solid #4ca1af;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    .projects div {
+      background-color: #f9fafc;
+      border-left: 4px solid #4ca1af;
+      margin: 15px 0;
+      padding: 15px;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      color: #777;
+    }
+    footer p {
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h1>Mahmoud<br>Khader<br>Arafah</h1>
+    <p>Web Learner</p>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <div class="content">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! I'm <strong>Mahmoud Khader Arafah</strong>. I'm learning web development and building my skills step by step. 
+        This simple website reflects my early progress in coding and creating digital content.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div>
+        <h3>Weather App</h3>
+        <p>A simple weather application built using HTML, CSS, and JavaScript. It allows users to check real-time weather information by city name using an open API.</p>
+      </div>
+      <div>
+        <h3>No projects yet</h3>
+        <p>Currently learning and preparing for my next project soon.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>You can reach me at:</p>
+      <p><strong><a href="mailto:m7m9d3rafa@gmail.com">m7m9d3rafa@gmail.com</a></strong></p>
+    </section>
+
+    <footer>
+      <p>© 2025 Mahmoud Khader Arafah — All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
